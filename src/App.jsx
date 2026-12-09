@@ -34,10 +34,10 @@ export default function App() {
       <line x1="0" y1="2" x2={width} y2={2} stroke="#e5011c"/>
       <rect x="0" y="2" width={xScale(4)} height={yScale.bandwidth()/2} fill="#e5011c" />
     </svg>
-    <h1 style={{ textAlign: "left", fontSize: 28, color: "#121212", margin: "8px 0 4px" }}>
+    <h1>
       Escape artists
       </h1>
-      <h2 style={{ textAlign: "left", fontSize: 18, color: "#333333"}}>
+      <h2>
     Number of laboratory-acquired infections, 1970-2021
     </h2>
     <svg width={width} height={height}>
